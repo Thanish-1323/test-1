@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions</title>
+    </head>
+    <body>
+        <script>
+            function greet(){
+                console.log("Hello World");
+            }
+            greet();
+
+            function greets(name){
+                console.log("Hello " + name);
+            }
+            greets("Programmer..!");
+
+            function add(a,b){
+                return a + b;
+            }
+            let result = add(6,13);
+            console.log("The sum is: " + result);
+
+            const multiply = function(a,b){
+                return a * b; 
+            }
+            console.log("The product is: " + multiply(6,13));
+
+            let Add = (a,b) => a + b;
+            console.log("The sum is: " + Add(6,13));
+
+            function Greet(name = "Guest"){
+                console.log("Hello "+ name);
+            }
+            Greet();
+            Greet("Thanish..!");
+
+            function Greet1(name, callback){
+                console.log("Hello " + name);
+                callback();
+            }
+            function SayBye(){
+                console.log("GoodByeee...!");
+            }
+            Greet1("Thanish....!", SayBye);
+
+            setTimeout(function(){
+                console.log("Executed after 2 seconds");
+            },2000);
+
+            function multiplier(factor){
+                return function(num){
+                    return num * factor;
+                };
+            }
+            let double = multiplier(2);
+            console.log(double(8));
+
+            function factorial(n){
+                if (n == 1)
+                return 1;
+            return n * factorial(n - 1);
+            }
+            console.log(factorial(5));
+        </script>
+    </body>
+</html>

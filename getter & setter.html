@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Getter and Setter</title>
+    </head>
+    <body>
+        <script language="javascript">
+           const person= {
+            firstName:"Thanish",
+            lastName:"Kumar",
+            get fullName(){
+                return this.firstName+ " " +this.lastName;
+            },
+            set fullName(name){
+                const parts = name.split(" ");
+                this.firstName = parts[0];
+                this.lastName = parts[1];
+            }
+           };
+           document.write(person.fullName);
+           document.write("<br>");
+           person.fullName = "Kanna Thanish";
+           document.write(person.fullName);
+           document.write("<br>");
+           document.write(person.lastName);
+        </script>
+    </body>
+</html>
